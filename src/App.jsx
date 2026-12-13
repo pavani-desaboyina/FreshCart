@@ -4,7 +4,7 @@ import { BrowserRouter, Link, Route, Routes, Navigate } from "react-router-dom";
 
 import Home from "./Home";
 import Veg from "./Veg";
-import NonVeg from "./NonVeg";
+import NonVeg from "./Nonveg";
 import Desserts from "./Desserts";
 import AboutUs from "./AboutUs";
 import Cart from "./Cart";
@@ -74,7 +74,7 @@ function App() {
             <Route path="/" element={<Navigate to="/home" replace />} />
             <Route path="/home" element={<Home />} />
             <Route path="/veg" element={<Veg />} />
-            <Route path="/nonveg" element={<NonVeg />} />
+            <Route path="/nonveg" element={<Nonveg />} />
             <Route path="/desserts" element={<Desserts />} />
             <Route path="/aboutus" element={<AboutUs />} />
             <Route path="/cart" element={<Cart />} />
