@@ -1,0 +1,145 @@
+
+.desserts-container {
+  padding: 40px 7%;
+  background: #ffffff;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+/* Heading */
+.desserts-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.desserts-heading h1 {
+  color: #a34b72;
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.desserts-heading p {
+  color: #737d75;
+  font-size: 15px;
+}
+
+/* Product Grid */
+.desserts-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+/* Product Card */
+.desserts-card {
+  border: 1px solid #f0e3e9;
+  border-radius: 10px;
+  overflow: hidden;
+  background: white;
+  transition: 0.3s;
+}
+
+.desserts-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Product Image */
+.desserts-image {
+  height: 180px;
+  position: relative;
+  overflow: hidden;
+}
+
+.desserts-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.dessert-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: #a34b72;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+}
+
+/* Product Details */
+.desserts-details {
+  padding: 16px;
+}
+
+.desserts-details h3 {
+  color: #382b32;
+  font-size: 18px;
+  margin: 0 0 8px;
+}
+
+.desserts-details p {
+  color: #7b847d;
+  font-size: 13px;
+  margin: 0 0 10px;
+  min-height: 30px;
+}
+
+.desserts-quantity {
+  color: #a34b72;
+  font-size: 13px;
+}
+
+/* Price and Button */
+.desserts-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+
+.desserts-footer h3 {
+  color: #a34b72;
+  margin: 0;
+  font-size: 19px;
+}
+
+.desserts-footer button {
+  background: #a34b72;
+  color: white;
+  border: none;
+  padding: 9px 13px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: 0.2s;
+}
+
+.desserts-footer button:hover {
+  background: #803657;
+}
+
+/* Responsive */
+@media (max-width: 1000px) {
+  .desserts-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 700px) {
+  .desserts-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+
+  .desserts-container {
+    padding: 25px 4%;
+  }
+}
+
+@media (max-width: 450px) {
+  .desserts-grid {
+    grid-template-columns: 1fr;
+  }
+}
