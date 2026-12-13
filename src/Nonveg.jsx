@@ -1,6 +1,6 @@
 
 import React from "react";
-import "./NonVeg.css";
+import "./Nonveg.css";
 
 import { useDispatch } from "react-redux";
 import { addToCart } from "./CartSlice";
@@ -98,9 +98,11 @@ const nonVegItems = [
 
                 <h3>₹{item.price}</h3>
 
-                <button onClick={() => handleAddToCart(item)}>
+               <button> onClick={() => {
+                dispatch(addToCart(item));
+                }}
                   Add to Cart
-                </button>
+                  </button>
 
               </div>
 
