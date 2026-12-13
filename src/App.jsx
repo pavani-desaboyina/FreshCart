@@ -74,7 +74,7 @@ function App() {
             <Route path="/" element={<Navigate to="/home" replace />} />
             <Route path="/home" element={<Home />} />
             <Route path="/veg" element={<Veg />} />
-            <Route path="/nonveg" element={<Nonveg />} />
+            <Route path="/nonveg" element={<NonVeg />} />
             <Route path="/desserts" element={<Desserts />} />
             <Route path="/aboutus" element={<AboutUs />} />
             <Route path="/cart" element={<Cart />} />
