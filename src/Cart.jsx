@@ -2,7 +2,8 @@
 import React from "react";
 import "./Cart.css";
 import { useSelector, useDispatch } from "react-redux";
-import { addToCart } from "./CartSlice";
+import { addToCart, decrementQuantity, removeFromCart } from "./CartSlice";
+import { toast, ToastContainer } from "react-toastify";
 
 function Cart() {
 
@@ -14,9 +15,14 @@ function Cart() {
   );
 
   return (
+
+  
+
     <div className="cart-container">
 
       <h1>My Cart</h1>
+
+      <ToastContainer position="top-right" autoClose={5000} />
       <p className="cart-subtitle">Your FreshCart Shopping Details</p>
 
       {cartItems.length === 0 ? (
@@ -43,9 +49,23 @@ function Cart() {
                   Total Price: ₹{item.price * item.quantity}
                 </h4>
 
-                <button onClick={() => dispatch(addToCart(item))}>
-                  Add One More +
-                </button>
+               <button onClick={() => dispatch(addToCart(item))}>
+  +
+</button>
+
+<button onClick={() => dispatch(decrementQuantity(item))}>
+  -
+</button>
+
+               <button
+  onClick={() => {
+    dispatch(removeFromCart(item));
+    toast.error(`Product ${item.name} removed from cart successfully!`);
+  }}
+>
+  Remove
+</button>
+		)	
 
               </div>
 
