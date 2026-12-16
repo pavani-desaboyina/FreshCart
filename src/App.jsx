@@ -26,7 +26,7 @@ function App() {
 
           {/* Company Logo */}
           <div className="company-logo">
-            <h1>FreshCart<span>.</span></h1>
+            <h1>FreshCart<span></span></h1>
             <p>FOOD DELIVERY</p>
           </div>
 
