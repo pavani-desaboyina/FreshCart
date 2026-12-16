@@ -16,8 +16,6 @@ function Cart() {
 
   return (
 
-  
-
     <div className="cart-container">
 
       <h1>My Cart</h1>
@@ -65,7 +63,7 @@ function Cart() {
 >
   Remove
 </button>
-		)	
+		
 
               </div>
 
